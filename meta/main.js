@@ -48,7 +48,7 @@ function processCommits(data) {
         let { author, date, time, timezone, datetime } = first;
         let ret = {
           id: commit,
-          url: 'https://github.com/jam0113/DSC106_lab1/commit/' + commit,
+          url: 'https://github.com/jam0113/portfolio_page/commit/' + commit,
           author,
           date,
           time,
